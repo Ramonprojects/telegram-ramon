@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mago Tips - Dicas de Apostas Esportivas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: black;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        @keyframes jump {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse-custom {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        @keyframes bounce-custom {
+            0%, 100% { transform: translateY(-25%); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+            50% { transform: translateY(0); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+        }
+
+        .animate-jump {
+            animation: jump 2s ease-in-out infinite;
+        }
+
+        .animate-pulse-custom {
+            animation: pulse-custom 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        .animate-bounce-custom {
+            animation: bounce-custom 1s infinite;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(to right, #facc15, #eab308, #facc15);
+            background-size: 200% 100%;
+            transition: all 0.5s;
+        }
+
+        .btn-gradient:hover {
+            background-position: right center;
+            box-shadow: 0 0 50px rgba(250, 204, 21, 1);
+            transform: scale(1.1);
+        }
+
+        .btn-shadow {
+            box-shadow: 0 0 30px rgba(250, 204, 21, 0.8);
+        }
+
+        .mobile-btn-shadow {
+            box-shadow: 0 0 20px rgba(250, 204, 21, 0.6);
+        }
+
+        .shine-effect {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shine-effect::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: skewX(-12deg);
+            transition: 1s;
+        }
+
+        .shine-effect:hover::after {
+            left: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="flex items-center justify-between p-4 border-b-2 border-yellow-400 bg-black">
+        <div class="flex items-center gap-2">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/22-jNkGSPRI6bcMDkg4cyjFx2VKZsiih7.png" alt="Logo Mago Tips" class="h-12 md:h-8 w-auto">
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+            <div class="bg-gray-700 rounded-full w-8 h-8 flex items-center justify-center text-xs font-bold">+18</div>
+            <div class="text-[10px] leading-tight uppercase">
+                JOGUE COM<br>RESPONSABILIDADE
+            </div>
+        </div>
+    </header>
+
+    <main class="relative">
+        <!-- Hero Image Section -->
+        <div class="w-full relative">
+            <img src="https://v0-magotipsclone-pf.vercel.app/images/celebration.png" alt="Celebração no estádio" class="w-full h-auto object-cover max-h-96 lg:max-h-[500px]">
+            <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-black/70 to-transparent"></div>
+        </div>
+
+        <!-- Desktop Content Section -->
+        <section class="hidden md:flex relative min-h-screen items-center -mt-72">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40" style="background-image:url('https://ramonomago.com.br/wp-content/uploads/2025/07/3.jpg')"></div>
+            <div class="relative z-10 container mx-auto px-4 lg:px-8">
+                <div class="text-center max-w-4xl mx-auto">
+                    <h1 class="text-8xl lg:text-[10rem] xl:text-[12rem] font-black text-yellow-400 mb-6 leading-none tracking-tighter">PARABÉNS</h1>
+                    <h2 class="text-3xl lg:text-4xl xl:text-5xl font-bold mb-6 text-white">AGORA FALTA APENAS UM PASSO</h2>
+                    <div class="text-xl lg:text-2xl xl:text-3xl mb-8 leading-relaxed text-white">
+                        <p>Toque no botão abaixo e entre no<br>
+                        <span class="font-bold text-yellow-400">GRUPO GRÁTIS</span> para receber dicas<br>
+                        todos os dias.</p>
+                    </div>
+                    
+                    <a href="https://t.me/+-CR3W2MDzw43OTgx" target="_blank" class="inline-flex items-center justify-center gap-3 btn-gradient btn-shadow shine-effect text-black font-bold py-8 px-12 text-2xl lg:text-3xl rounded-xl animate-jump animate-pulse-custom">
+                        <span class="animate-bounce-custom">⚽</span>
+                        CLIQUE PARA ENTRAR NO GRUPO
+                        <span class="animate-bounce-custom">⚽</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile Content Section -->
+        <section class="md:hidden bg-black px-4 py-8">
+            <div class="text-center">
+                <h1 class="text-5xl font-black text-yellow-400 mb-2 tracking-tighter">PARABÉNS</h1>
+                <h2 class="text-xl font-bold mb-2">AGORA FALTA APENAS UM PASSO</h2>
+                <div class="text-base mb-6 leading-relaxed">
+                    <p>Toque no botão abaixo e entre no<br>
+                    <span class="font-bold text-yellow-400">GRUPO GRÁTIS</span> para receber dicas<br>
+                    todos os dias.</p>
+                </div>
+                
+                <a href="https://t.me/+-CR3W2MDzw43OTgx" target="_blank" class="inline-flex items-center justify-center gap-2 btn-gradient mobile-btn-shadow shine-effect text-black font-bold py-6 px-8 text-xl rounded-lg w-full max-w-sm animate-jump animate-pulse-custom">
+                    <span class="animate-bounce-custom">⚽</span>
+                    ENTRAR NO GRUPO
+                    <span class="animate-bounce-custom">⚽</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Telegram Apps Section -->
+        <section class="bg-black px-4 lg:px-8 py-12 lg:py-16">
+            <div class="text-center max-w-3xl mx-auto">
+                <h3 class="text-2xl lg:text-3xl font-bold mb-6 text-white">Você ainda não tem Telegram?</h3>
+                <p class="text-lg lg:text-xl mb-8 text-gray-400">Baixe o aplicativo clicando no botão abaixo:</p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <!-- Google Play -->
+                    <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" class="flex items-center gap-4 bg-black border border-gray-600 rounded-lg px-8 py-4 hover:bg-gray-900 transition-all duration-300 hover:border-yellow-400 transform hover:scale-105 w-full sm:w-auto">
+                        <div class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-pink-500 rounded-sm flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.61 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <div class="text-[10px] text-gray-400 uppercase font-bold">DISPONÍVEL NO</div>
+                            <div class="text-lg font-bold text-white">Google Play</div>
+                        </div>
+                    </a>
+
+                    <!-- App Store -->
+                    <a href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" class="flex items-center gap-4 bg-black border border-gray-600 rounded-lg px-8 py-4 hover:bg-gray-900 transition-all duration-300 hover:border-yellow-400 transform hover:scale-105 w-full sm:w-auto">
+                        <div class="w-10 h-10 bg-blue-500 rounded-sm flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"></path>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <div class="text-[10px] text-gray-400 uppercase font-bold">Disponível na</div>
+                            <div class="text-lg font-bold text-white">App Store</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="h-[100px]"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-12">
+        <div class="container mx-auto px-4 text-center text-sm text-gray-500">
+            <p class="mb-4">Mago Tips © Todos os direitos reservados</p>
+            <p class="leading-relaxed">
+                Apostas esportivas são para <strong>maiores de 18 anos</strong> e<br>
+                não é garantia de ganho fácil ou rápido. <br>
+                <strong class="text-gray-400">JOGUE COM RESPONSABILIDADE</strong>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Facebook Pixel (Opcional, mantido do original) -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1334728107861230');
+        fbq('track', 'PageView');
+    </script>
+</body>
+</html>
